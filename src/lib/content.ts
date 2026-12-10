@@ -1,9 +1,12 @@
 export const site = {
-  name: "Talentovix",
-  tagline: "Talent. Technology. Transformation.",
+  name: "TalentVision IT Solutions",
+  shortName: "TalentVision",
+  descriptor: "IT Solutions",
+  tagline: "Connecting Talent. Transforming Technology.",
+  url: "https://talentvisionit.com",
   description:
-    "Talentovix is an international talent and consulting group helping enterprises build high-performing teams, modernize technology, and accelerate transformation across 30+ countries.",
-  email: "hello@talentovix.com",
+    "TalentVision IT Solutions connects enterprises with world-class technology talent and delivers the IT services that turn ambition into results — from cloud and AI to software engineering and managed teams.",
+  email: "hello@talentvisionit.com",
   phone: "+1 (415) 555-0142",
   year: 2026,
 };
@@ -296,7 +299,7 @@ export const insights: Insight[] = [
     readTime: "5 min read",
     gradient: "from-amber-400 via-orange-500 to-red-600",
     body: [
-      "Facing an ambitious digital roadmap and a tight domestic labor market, a leading North American insurer partnered with Talentovix to build a nearshore engineering center.",
+      "Facing an ambitious digital roadmap and a tight domestic labor market, a leading North American insurer partnered with TalentVision to build a nearshore engineering center.",
       "Within nine months, the center grew to 400 engineers across three cities, delivering a new policy administration platform and reducing release cycles from quarterly to bi-weekly.",
     ],
   },

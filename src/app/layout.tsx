@@ -15,16 +15,16 @@ const serif = Instrument_Serif({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://talentovix.com"),
+  metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} — International Talent & Consulting Group`,
+    default: `${site.name} — ${site.tagline}`,
     template: `%s | ${site.name}`,
   },
   description: site.description,
   openGraph: {
     type: "website",
     siteName: site.name,
-    title: `${site.name} — International Talent & Consulting Group`,
+    title: `${site.name} — ${site.tagline}`,
     description: site.description,
   },
   twitter: { card: "summary_large_image" },

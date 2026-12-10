@@ -6,7 +6,7 @@ import { ContactForm } from "./contact-form";
 
 export const metadata: Metadata = {
   title: "Contact us",
-  description: "Talk to a Talentovix expert about talent, consulting and technology.",
+  description: "Talk to a TalentVision expert about IT talent, consulting and technology solutions.",
 };
 
 export default function ContactPage() {

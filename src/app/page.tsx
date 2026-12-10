@@ -45,15 +45,15 @@ function Hero() {
           </Reveal>
           <Reveal delay={0.1}>
             <h1 className="mt-8 font-display text-5xl font-semibold leading-[1.02] tracking-tight text-balance sm:text-6xl lg:text-[5.25rem]">
-              Where great talent meets{" "}
-              <span className="font-serif font-normal italic text-gradient">bold</span>{" "}
-              transformation.
+              Connecting talent.{" "}
+              <span className="font-serif font-normal italic text-gradient">Transforming</span>{" "}
+              technology.
             </h1>
           </Reveal>
           <Reveal delay={0.2}>
             <p className="mt-8 max-w-xl text-lg leading-relaxed text-white/70 sm:text-xl">
-              Talentovix is an international talent and consulting group. We bring together 12,000 experts in
-              strategy, technology and people to help enterprises reinvent how they grow.
+              TalentVision IT Solutions brings together 12,000 experts in technology, strategy and talent —
+              matching enterprises with the right people and delivering the IT solutions that move them forward.
             </p>
           </Reveal>
           <Reveal delay={0.3}>
@@ -190,7 +190,7 @@ function DifferenceSection() {
       <Container className="relative grid gap-16 lg:grid-cols-2 lg:gap-24">
         <Reveal className="lg:sticky lg:top-32 lg:self-start">
           <SectionHeading
-            eyebrow="Why Talentovix"
+            eyebrow="Why TalentVision"
             title="The partner that brings both the strategy and the people to deliver it."
             text="Most firms advise. Others staff. We do both — combining consulting rigor with a global talent engine so transformation doesn't stall for lack of the right expertise."
           />

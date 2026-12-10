@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 const perks = [
   { icon: Laptop, title: "Flexible & remote-first", text: "Work from one of 17 hubs or from home — we're built for distributed teams." },
-  { icon: GraduationCap, title: "Learning budget", text: "Annual budget for certifications, conferences and our Talentovix Academy." },
+  { icon: GraduationCap, title: "Learning budget", text: "Annual budget for certifications, conferences and our TalentVision Academy." },
   { icon: Plane, title: "Global mobility", text: "Opportunities to relocate or work on international engagements." },
   { icon: HeartPulse, title: "Wellbeing", text: "Comprehensive health cover, mental health support and wellness days." },
 ];
@@ -37,7 +37,7 @@ export default function CareersPage() {
       <section className="bg-white py-24 sm:py-32">
         <Container>
           <Reveal>
-            <SectionHeading eyebrow="Life at Talentovix" title="Grow faster, together." />
+            <SectionHeading eyebrow="Life at TalentVision" title="Grow faster, together." />
           </Reveal>
           <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {perks.map((p, i) => (

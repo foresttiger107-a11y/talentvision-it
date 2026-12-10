@@ -1,4 +1,6 @@
-# Talentovix — corporate website
+# TalentVision IT Solutions — corporate website
+
+_Connecting Talent. Transforming Technology._
 
 Marketing site for an international talent & consulting group (Accenture / EPAM style).
 

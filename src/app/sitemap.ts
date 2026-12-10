@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
-import { insights, services } from "@/lib/content";
+import { insights, services, site } from "@/lib/content";
 
-const base = "https://talentovix.com";
+const base = site.url;
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const pages = ["", "/services", "/industries", "/insights", "/about", "/careers", "/contact"];

@@ -7,7 +7,7 @@ import clsx from "clsx";
 import { AnimatePresence, motion } from "motion/react";
 import { ArrowRight, ChevronDown, Menu, X } from "lucide-react";
 import { navigation, services, site } from "@/lib/content";
-import { Logo, ServiceIcon } from "@/components/icons";
+import { Logo, ServiceIcon, Wordmark } from "@/components/icons";
 
 export function Header() {
   const pathname = usePathname();
@@ -48,8 +48,8 @@ export function Header() {
     >
       <div className="mx-auto flex h-18 max-w-7xl items-center justify-between px-5 sm:px-8">
         <Link href="/" className="flex items-center gap-2.5 text-white" aria-label={`${site.name} home`}>
-          <Logo className="size-8" />
-          <span className="font-display text-xl font-semibold tracking-tight">{site.name}</span>
+          <Logo className="size-9" />
+          <Wordmark />
         </Link>
 
         <nav className="hidden items-center gap-1 lg:flex" aria-label="Main">

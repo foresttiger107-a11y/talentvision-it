@@ -35,7 +35,7 @@ export default function AboutPage() {
             Built around <span className="font-serif font-normal italic text-gradient">people</span>, since day one.
           </>
         }
-        text="Talentovix started with a simple belief: transformation succeeds or fails on talent. Today we're an international group combining consulting, engineering and talent services under one roof."
+        text="TalentVision IT Solutions started with a simple belief: technology transformation succeeds or fails on talent. Today we combine IT consulting, engineering and talent services under one roof."
       />
 
       <section className="bg-white py-24 sm:py-32">
@@ -96,7 +96,7 @@ export default function AboutPage() {
       <section className="bg-white py-24 sm:py-32">
         <Container>
           <Reveal>
-            <SectionHeading eyebrow="Leadership" title="Meet the people leading Talentovix." />
+            <SectionHeading eyebrow="Leadership" title="Meet the people leading TalentVision." />
           </Reveal>
           <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {leaders.map((l, i) => (

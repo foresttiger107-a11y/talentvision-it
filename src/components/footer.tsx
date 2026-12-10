@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { industries, services, site } from "@/lib/content";
-import { Logo } from "@/components/icons";
+import { Logo, Wordmark } from "@/components/icons";
 import { Container } from "@/components/ui";
 
 const company = [
@@ -34,10 +34,11 @@ export function Footer() {
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-6">
             <Link href="/" className="flex items-center gap-2.5">
-              <Logo className="size-8" />
-              <span className="font-display text-xl font-semibold">{site.name}</span>
+              <Logo className="size-9" />
+              <Wordmark />
             </Link>
-            <p className="mt-5 max-w-sm text-sm leading-relaxed text-white/60">{site.description}</p>
+            <p className="mt-5 font-display text-lg font-medium text-gradient">{site.tagline}</p>
+            <p className="mt-3 max-w-sm text-sm leading-relaxed text-white/60">{site.description}</p>
             <div className="mt-6 flex gap-3">
               {[
                 { label: "LinkedIn", icon: <LinkedIn /> },
@@ -65,7 +66,7 @@ export function Footer() {
 
         <div className="mt-16 flex flex-col gap-4 border-t border-white/10 pt-8 text-xs text-white/50 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {site.year} {site.name} Group. All rights reserved.
+            © {site.year} {site.name}. All rights reserved.
           </p>
           <div className="flex flex-wrap gap-6">
             <a href="#" className="hover:text-white">Privacy</a>
@@ -79,7 +80,7 @@ export function Footer() {
         aria-hidden
         className="pointer-events-none select-none text-center font-display text-[20vw] font-bold leading-[0.8] tracking-tighter text-white/[0.03]"
       >
-        {site.name}
+        {site.shortName}
       </div>
     </footer>
   );
